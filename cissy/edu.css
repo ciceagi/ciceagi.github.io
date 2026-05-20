@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+    body{background-color: light blue;}
+    h1{color: aqua;}
+        <link rel="stylesheet"href="stlyle.css"
+        <title>MY FIRST WEB PAGE</title>
+    </head>
+     <div class="menu">
+        <h1><p><a href="index.html">home</a>|<a href="edu.html">education</a>|<a href="hobbies.html">hobbies</a>|<a href="contact.html">contact</a></p></h1>
+    </div>
+        <footer>
+                <div class="footer-bottom"><p>&copy;2026 Currently at Mbale Secondary School.All rights reserved.By Lunyolo Cissy</p></footer>
+       

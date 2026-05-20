@@ -1,0 +1,73 @@
+body{background-color: lightblue;}
+h1{color: navy;}
+h2{color: navy;}
+h3{color: navy;}
+h4{color: navy;}
+h5{color: navy;}
+body {margin: 2;font-family: 
+    Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+content {flex: 1;
+padding: 20px;
+}
+footer {background-color:aqua;
+color: black;
+text-align: center;
+padding: 10px;}
+.profile-container{
+    display: flex;
+    justify-content: center; /* horizontal
+    center */
+    
+.profile-pic{
+    width: 150px;
+    height: 250px; 
+    border-radius: 50%;
+}
+.center-text{
+      text-align: center;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+
+}
+.footer{
+    background-color: #111;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.whatsapp-icon{
+    width: 50px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.whatsapp-icon:hover{
+    transform: scale(1.1);
+}
+.business{
+    text-align: center;
+padding: 40px;
+}
+.business h1{
+color: darkblue;
+}
+.business p{
+    font-size: 18px;
+}
+.business img{
+    width: 300px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
